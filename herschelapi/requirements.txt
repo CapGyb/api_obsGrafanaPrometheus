@@ -1,0 +1,7 @@
+argon2-cffi==25.1.0
+fastapi==0.115.14
+itsdangerous==2.2.0
+loguru==0.7.3
+prometheus-client==0.22.1
+psycopg[binary,pool]==3.2.9
+uvicorn==0.34.3
